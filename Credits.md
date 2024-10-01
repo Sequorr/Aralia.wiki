@@ -1,0 +1,1 @@
+Aralia was built using [discord.js](https://discord.js.org/), a [Node](https://nodejs.org/en)-based JavaScript library.
