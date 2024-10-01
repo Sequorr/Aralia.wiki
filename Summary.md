@@ -1,5 +1,3 @@
-# Summary
-
 Aralia is a shitty Discord bot that I wrote because I wanted something that could do just about everything. Instead of having five or more bots in my server to handle various tasks, I wanted to just have one that can do it all (excluding music - I'm not trying to get sued).
 
 Some important notes:
